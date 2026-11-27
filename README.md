@@ -9,7 +9,7 @@ This study examines whether readers recall an AI or human source label attached 
 ## Repository contents
 
 - [`paper/highlighted-manuscript.pdf`](paper/highlighted-manuscript.pdf) — the supplied six-page manuscript, including its revision markings.
-- [`results/results.txt`](results/results.txt) — a short summary of results reported in the manuscript.
+- [`src/analysis.py`](src/analysis.py) — the study analysis script, included with permission and source attribution.\n- [`results/results.txt`](results/results.txt) — a short summary of results reported in the manuscript.
 
 ## Reported findings
 
@@ -21,9 +21,10 @@ These figures summarize the supplied manuscript and have not been independently 
 
 ## Data and code
 
-Participant-level data and analysis source code were not included with the supplied file, so this repository does not support independent reproduction of the analyses.
+The analysis script is included with permission from the study-code contributor; see [`src/README.md`](src/README.md) for attribution. The participant-level `responses.csv` dataset is not included, so the analysis cannot be independently reproduced from this repository alone.
 
 ## Citation and reuse
 
-The supplied PDF has no author byline or publication details. Add complete attribution when those details are available. No reuse license is provided.
+The supplied PDF has no author byline or publication details. Add complete manuscript citation details when available. No blanket reuse license is provided; see `src/README.md` for source-code attribution and permission.
+
 
