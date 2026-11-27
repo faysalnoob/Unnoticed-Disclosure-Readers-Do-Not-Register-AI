@@ -1,0 +1,29 @@
+# Unnoticed Disclosure: Readers Do Not Register AI Source Labels on De-Influencing Content
+
+> **Manuscript status:** Highlighted working manuscript. The supplied PDF includes inline revision markers. No publication or peer-review status is asserted.
+
+## Overview
+
+This study examines whether readers recall an AI or human source label attached to de-influencing content, and whether the stated source affects consumer trust. The manuscript reports a between-subjects online questionnaire with 183 retained participants.
+
+## Repository contents
+
+- [`paper/highlighted-manuscript.pdf`](paper/highlighted-manuscript.pdf) — the supplied six-page manuscript, including its revision markings.
+- [`results/results.txt`](results/results.txt) — a short summary of results reported in the manuscript.
+
+## Reported findings
+
+- Among the 174 participants who selected either source in the recall check, 53.4% identified the displayed label correctly; the manuscript reports that this was not significantly above chance (*p* = .404).
+- Answers to the recall check did not show a detectable association with the label shown (χ²(1) = 1.28, *p* = .257; κ = .08).
+- Reported consumer-trust scores were 60.40 for the human-label condition and 62.50 for the AI-label condition; the manuscript reports no statistically significant difference (*p* = .577).
+
+These figures summarize the supplied manuscript and have not been independently reproduced from participant-level data.
+
+## Data and code
+
+Participant-level data and analysis source code were not included with the supplied file, so this repository does not support independent reproduction of the analyses.
+
+## Citation and reuse
+
+The supplied PDF has no author byline or publication details. Add complete attribution when those details are available. No reuse license is provided.
+
