@@ -6,5 +6,7 @@ The following figures are reported in the included highlighted working manuscrip
 - **Source-label recall:** 93/183 (50.8%) named the assigned source; among the 174 who selected either source, accuracy was 53.4% (binomial *p* = .404).
 - **Label and answer:** χ²(1) = 1.28, *p* = .257; κ = .08.
 - **Consumer trust:** human-label condition *M* = 60.40; AI-label condition *M* = 62.50; Welch *t*(132.8) = −0.56, *p* = .577.
-- **Analysis source:** `src/analysis.py`, included with permission and attribution.\n- **Dataset:** participant-level `responses.csv` was not supplied, so these analyses cannot be independently rerun from this repository.
+- **Analysis source:** `src/analysis.py`, included with permission and attribution.
+- **Dataset:** participant-level `responses.csv` was not supplied, so these analyses cannot be independently rerun from this repository.
+
 
